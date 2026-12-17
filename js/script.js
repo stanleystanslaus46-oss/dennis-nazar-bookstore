@@ -127,7 +127,7 @@ function applyTypography(){
       </article>`;
     }).join(''):`<div class="admin-empty"><strong>No upcoming books.</strong><span>New titles can be added from the Admin Dashboard.</span></div>`;
   }
-  $$$('.reveal').forEach(e=>{if('IntersectionObserver'in window)e.classList.remove('visible');});
+  $$('.reveal').forEach(e=>{if('IntersectionObserver'in window)e.classList.remove('visible');});
   $$('.book-card.reveal,.coming-card.reveal').forEach(e=>{
     if(e.getBoundingClientRect().top < window.innerHeight + 180)e.classList.add('visible');
   });
