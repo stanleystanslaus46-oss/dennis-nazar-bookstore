@@ -26,7 +26,7 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 	function applyMedia(){
   const mediaConfig=SITE_CONFIG.media||{};
   const hero=document.querySelector('.hero');
-  if(mediaConfig.hero)document.documentElement.style.setProperty('--hero-image','url("'+String(mediaConfig.hero).replace(/"/g,'\\\"')+'")');
+  if(mediaConfig.hero){const heroImage=String(mediaConfig.hero).replace(/assets\/dennis-nazar-hero-background\.webp(?:\?v=[^"]*)?/,'assets/dennis-nazar-hero-background.webp?v=20261218');document.documentElement.style.setProperty('--hero-image','url("'+heroImage.replace(/"/g,'\\\"')+'")');}
   const authorSrc=mediaConfig.author;
   if(authorSrc){$$('.about-author-image img').forEach(img=>{img.src=authorSrc;img.dataset.mediaManaged='true'});const heroAuthor=$('.hero-author img');if(heroAuthor)heroAuthor.src=authorSrc;}
   const videoSrc=mediaConfig.courseVideo;

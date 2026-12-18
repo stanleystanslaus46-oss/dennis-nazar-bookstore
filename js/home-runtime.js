@@ -23,7 +23,7 @@ function applyConfig(){
   set(".footer-brand-col p",c.footerTagline);
   set(".footer-email",CONFIG.email);
   const email=$(".footer-email"); if(email) email.href="mailto:"+CONFIG.email;
-  if(media.hero){document.documentElement.style.setProperty("--hero-image",'url("'+String(media.hero).replace(/"/g,'\"')+'")')}
+  if(media.hero){const heroImage=String(media.hero).replace(/assets\/dennis-nazar-hero-background\.webp(?:\?v=[^"]*)?/,'assets/dennis-nazar-hero-background.webp?v=20261218');document.documentElement.style.setProperty("--hero-image",'url("'+heroImage.replace(/"/g,'\"')+'")')}
   if(media.author)$$(".about-author-image img").forEach(img=>img.src=media.author);
 }
 
